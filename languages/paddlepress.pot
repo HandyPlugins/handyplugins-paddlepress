@@ -2,14 +2,14 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: HandyPlugins PaddlePress - Paddle Integration for WordPress 2.5.3\n"
+"Project-Id-Version: HandyPlugins PaddlePress - Paddle Integration for WordPress 2.6\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/handyplugins-paddlepress\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-08-18T13:26:29+00:00\n"
+"POT-Creation-Date: 2026-11-28T20:39:57+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: handyplugins-paddlepress\n"
@@ -178,6 +178,10 @@ msgstr ""
 msgid "ProfitWell Token"
 msgstr ""
 
+#: includes/settings.php:227
+msgid "Enter your public API token for ProfitWell. You can find your token under <code>ProfitWell > Account Settings > Integrations > API keys/Dev</code> <a href=\"https://www2.profitwell.com/app/account/integrations\" target=\"_blank\" rel=\"noopener\">(?)</a>."
+msgstr ""
+
 #: includes/settings.php:231
 msgid "Defer Paddle Scripts"
 msgstr ""
@@ -188,6 +192,10 @@ msgstr ""
 
 #: includes/settings.php:237
 msgid "Enabling deferred script execution resolves render-blocking issues associated with Paddle scripts, enhancing page load performance."
+msgstr ""
+
+#: includes/settings.php:242
+msgid "The following options are only available in the pro version."
 msgstr ""
 
 #: includes/settings.php:246
@@ -429,6 +437,7 @@ msgstr ""
 #: includes/settings.php:575
 #: includes/settings.php:743
 #: includes/shortcodes.php:41
+#: includes/shortcodes.php:125
 msgid "Buy Now!"
 msgstr ""
 
