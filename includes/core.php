@@ -242,10 +242,10 @@ function add_profitwell_script() {
 		return;
 	}
 
-	$start_options = '{}';
+	$start_options = new \stdClass();
 	$current_user  = wp_get_current_user();
 	if ( $current_user->exists() ) {
-		$start_options = "{user_email: '{$current_user->user_email}'}";
+		$start_options = [ 'user_email' => $current_user->user_email ];
 	}
 
 	?>
@@ -255,7 +255,7 @@ function add_profitwell_script() {
 				s.getElementById(o+'-js').getAttribute('data-pw-auth');m.parentNode.insertBefore(a,m);
 		})(window,document,'profitwell','script','https://public.profitwell.com/js/profitwell.js');
 
-		profitwell('start', <?php echo wp_kses_post( $start_options ); ?>);
+		profitwell('start', <?php echo wp_json_encode( $start_options ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>);
 	</script>
 	<?php
 }
