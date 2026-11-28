@@ -4,7 +4,7 @@ Tags: paddle, paddlepress, payment, software-licensing, membership
 Requires at least: 5.0
 Tested up to: 7.2
 Requires PHP: 7.2.5
-Stable tag: 2.5.3
+Stable tag: 2.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Donate link: https://handyplugins.co/donate/
@@ -98,6 +98,16 @@ You can pass a class attribute to the shortcode to customize the button. [Learn 
 3. Paddle Subscription Plans
 
 == Changelog ==
+
+= 2.6 (November 28, 2026) =
+* Security: Escape the `data-items` attribute in the `[paddlepress_billing]` shortcode.
+* Security: Require the `manage_options` capability to save settings.
+* Improved: Product names on the Prices page now come from the cached product list instead of one API request per price. [Paddle Billing]
+* Fixed: PHP warnings on the Prices page when a product cannot be fetched. [Paddle Billing]
+* Fixed: ProfitWell not starting for users whose email address contains an apostrophe.
+* Fixed: Active settings tab resetting after saving the settings twice.
+* Fixed: Missing and incorrect text domains.
+* Tested with WP 7.2
 
 = 2.5.3 (August 18, 2026) =
 * Tested with WP 7.1
