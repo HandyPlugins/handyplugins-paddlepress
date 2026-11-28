@@ -122,7 +122,7 @@ function paddlepress_billing_shortcode( $atts ) {
 	$atts = wp_parse_args(
 		$atts,
 		[
-			'label'    => esc_html__( 'Buy Now!', 'paddlepress' ),
+			'label'    => esc_html__( 'Buy Now!', 'handyplugins-paddlepress' ),
 			'price_id' => '',
 		]
 	);

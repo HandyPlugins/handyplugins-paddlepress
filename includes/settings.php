@@ -224,7 +224,7 @@ function settings_page() {
 								<label>
 									<input type="text" size="80" id="profitwell_public_api_token" name="profitwell_public_api_token" value="<?php echo esc_attr( $settings['profitwell_public_api_token'] ); ?>">
 								</label>
-								<p class="description"><?php echo wp_kses_post( 'Enter your public API token for ProfitWell. You can find your token under <code>ProfitWell > Account Settings > Integrations > API keys/Dev</code> <a href="https://www2.profitwell.com/app/account/integrations" target="_blank" rel="noopener">(?)</a>.', 'handyplugins-paddlepress' ); ?></p>
+								<p class="description"><?php echo wp_kses_post( __( 'Enter your public API token for ProfitWell. You can find your token under <code>ProfitWell > Account Settings > Integrations > API keys/Dev</code> <a href="https://www2.profitwell.com/app/account/integrations" target="_blank" rel="noopener">(?)</a>.', 'handyplugins-paddlepress' ) ); ?></p>
 							</td>
 						</tr>
 						<tr>
@@ -239,7 +239,7 @@ function settings_page() {
 						</tr>
 					</table>
 
-					<div class="notice inline notice-error"><p><?php esc_html_e( 'The following options are only available in the pro version.' ); ?></p></div>
+					<div class="notice inline notice-error"><p><?php esc_html_e( 'The following options are only available in the pro version.', 'handyplugins-paddlepress' ); ?></p></div>
 					<fieldset disabled>
 						<table class="form-table">
 							<tr>
