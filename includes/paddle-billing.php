@@ -203,10 +203,9 @@ function get_product_name_by_id( $product_id ) {
 
 	// check product name in get_billing_products() first and then make an individual request if not found
 	$products = get_products();
-	if ( isset( $products['response'] ) && ( $products['response']['products'] ) ) {
-		$products = $products['response']['products'];
-		foreach ( $products as $product ) {
-			if ( $product['id'] === $product_id ) {
+	if ( ! empty( $products['data'] ) && is_array( $products['data'] ) ) {
+		foreach ( $products['data'] as $product ) {
+			if ( isset( $product['id'], $product['name'] ) && $product['id'] === $product_id ) {
 				set_transient( $cache_key, $product['name'], MINUTE_IN_SECONDS * 15 ); // ttl 15 mins
 
 				return $product['name'];
@@ -219,8 +218,9 @@ function get_product_name_by_id( $product_id ) {
 	$request  = api_request( $endpoint, [ 'method' => 'GET' ] );
 	$response = wp_remote_retrieve_body( $request );
 
-	if ( $response ) {
-		$product = json_decode( $response, true );
+	$product = $response ? json_decode( $response, true ) : null;
+
+	if ( isset( $product['data']['name'] ) ) {
 		set_transient( $cache_key, $product['data']['name'], MINUTE_IN_SECONDS * 15 ); // ttl 15 mins
 
 		return $product['data']['name'];
