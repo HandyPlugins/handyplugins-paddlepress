@@ -614,7 +614,7 @@ function save_settings() {
 
 	$nonce = filter_input( INPUT_POST, 'paddlepress_settings', FILTER_SANITIZE_SPECIAL_CHARS );
 
-	if ( wp_verify_nonce( $nonce, 'paddlepress_settings' ) ) {
+	if ( wp_verify_nonce( $nonce, 'paddlepress_settings' ) && current_user_can( 'manage_options' ) ) {
 
 		if ( isset( $_POST['clear_api_cache'] ) ) {
 			purge_cache();
