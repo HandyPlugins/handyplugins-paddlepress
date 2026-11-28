@@ -106,7 +106,7 @@ function settings_page() {
 			<?php
 			wp_nonce_field( 'paddlepress_settings', 'paddlepress_settings' );
 			?>
-			<input type="hidden" id="current_section" name="current_section" value="<?php esc_attr( $current_section ); ?>" />
+			<input type="hidden" id="current_section" name="current_section" value="<?php echo esc_attr( $current_section ); ?>" />
 			<div id="pp-setting-tabs">
 				<div class="nav-tab-wrapper">
 					<ul>
