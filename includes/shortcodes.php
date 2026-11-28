@@ -136,7 +136,7 @@ function paddlepress_billing_shortcode( $atts ) {
 				],
 			]
 		);
-		$data_items_str = "data-items='" . $data_items . "'";
+		$data_items_str = 'data-items="' . esc_attr( $data_items ) . '"';
 	}
 
 	$email = '';
